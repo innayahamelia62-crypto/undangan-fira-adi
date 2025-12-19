@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #fdfcf9;
+  color: #333;
+  text-align: center;
+}
+
+.cover {
+  height: 100vh;
+  background: linear-gradient(#f6e6e0, #fff);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cover button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  background: #7a3e3e;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.content {
+  display: none;
+  padding: 40px 20px;
+}
+
+.info {
+  margin: 20px 0;
+}
+
+.countdown {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background: #7a3e3e;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+}
